@@ -1,0 +1,348 @@
+/* CSS Document */
+*{margin: 0px;
+ padding:0px;}
+
+#contenedor {background: #f6dadf;
+             width: 1510px;
+             margin: auto;
+             height: auto;}
+
+header {background: #f6dadf;
+	    position: fixed;
+	    top: 0;
+	    left: 0;
+	    z-index: 1000;
+        height: 135px;
+	    width:  1515px;}
+
+section {padding-top: 150px;}
+
+.logo{height: 114px; 
+	  position: relative;
+      right: -28px; 
+	  bottom: -5px;}
+
+#articulo1 {background: #f6dadf; 
+            height: 566px;
+	        width: 1510px;
+            margin: 0px;}
+
+#menu {position: relative;
+       width: 1480px;
+       left: 900px;
+	   margin-right: 100px;
+       top: -80px;}
+
+#menu a:link{color: #b4735b;}
+#menu a:visited{color: aliceblue;}
+#menu a:hover{background: #FFFFFF;}
+
+#menu a{font-family:"bree-serif";
+       font-size: 30px;
+	   font-weight: bold;
+       vertical-align: top;
+       padding: 10px;
+       text-decoration: none;
+	   margin-left: -10px;
+       margin-top: -8px;
+       display: inline-block}
+
+nav {position: relative; 
+	 right:  -900px;}
+
+.franja{background: #d6a590; 
+	    height: 35px;
+        position: relative; 
+	    top: -6px;}
+
+.social-icons {position: relative;
+               top: -478px;
+               right: -1400px;
+               display: flex;
+               flex-direction: column;
+               z-index: 999;}
+
+.social-icons img {width: 65px;
+                   height: 65px;}
+
+.social-icons img:hover {transform: scale(1.1, 1.1);}
+
+.contenedor-slider {width: 1510px;  
+                   height: 520px;   
+                   overflow: hidden; 
+                   margin: 100px auto 0 auto; 
+                   position: relative;
+                   top: -107px;}
+
+.animacionimg {height: 520px; 
+               width: 100%;}
+
+.animacion {list-style: none;
+           display: flex;
+           padding: 0;
+           margin: 0;
+           animation: slide 16s infinite alternate;}
+
+.animacion li {flex: 0 0 100%;}
+
+@keyframes slide {0%, 20% { transform: translateX(0); }
+                 25%, 45% { transform: translateX(-100%); }
+                 50%, 70% { transform: translateX(-200%); }
+                 75%, 100% { transform: translateX(-300%); }
+}
+
+.franja2 {background: #ad795b; 
+	     height: 50px;
+         opacity: 0.5; 
+	     position: relative;
+         top: -346px;}
+
+#articulo2 {background: #bfd6ef; 
+            height: 900px;
+            margin: 0px;}
+
+.titulo1{font-family: "patua-one"; 
+	    font-weight: bold;
+        font-size: 70px; 
+	    text-align: left;
+        position: relative;
+	    bottom: -37px;
+        right: -28px; 
+	    color: #ad795b;}
+
+.titulo1-2{font-family: "patua-one"; 
+	       font-weight: bold;
+           font-size: 38px; 
+	       text-align: left;
+           position: relative; 
+	       bottom: -23px;
+           right: -36px; 
+	       color: #ad795b;}
+
+#movimiento{position: relative;
+	        top: -36px;
+            right: -13px; 
+	        height: 10px;
+            margin: 0px;}
+
+.columna1{width: 355px; 
+	      height: 177px;
+          position: relative; 
+	      right: -36px;
+          bottom: -74px;}
+
+.azul{width:369px; height: 500px;}
+
+.azul:hover {transform: scale(1.1, 1.1);}
+
+.n-p1{font-family: montserrat; 
+	  font-weight: bold;
+      font-size: 30px;
+	  color: #ad795b;
+      text-align: center;
+      position: relative;
+      bottom: 10px;}
+
+.parrafocolumna1{font-family: montserrat;
+	             font: normal;
+                 color: black;
+	             text-align: center;
+                 font-size: 12px;}
+
+
+.columna2 {width: 355px; 
+	      height: 177px;
+          position: relative; 
+	      right: -568px;
+          bottom: 103px;}
+
+.rosa{width:369px; 
+	 height: 500px;}
+
+.rosa:hover {transform: scale(1.1, 1.1);}
+
+.n-p2{font-family: montserrat; 
+	  font-weight: bold;
+      font-size: 30px;
+	  color: #ad795b;
+      text-align: center;
+      position: relative;
+      bottom: 10px;}
+
+.parrafocolumna2{font-family: montserrat;
+	            font: normal;
+                color: black;
+	            text-align: center;
+                font-size: 12px;}
+
+.columna3 {width: 355px;
+	      height: 177px;
+          position: relative; 
+	      right: -1100px;
+          bottom: 281px;}
+
+.rojo{width:369px;
+	 height: 500px;}
+
+.rojo:hover {transform: scale(1.1, 1.1);}
+
+.n-p3{font-family: montserrat;
+	  font-weight: bold;
+      font-size: 30px;
+	  color: #ad795b;
+      text-align: center;
+      position: relative;
+      bottom: 10px}
+
+.parrafocolumna3{font-family: montserrat;
+	             font: normal;
+                 color:black; 
+	             text-align: center;
+                 font-size: 12px;}
+
+#articulo3 {background: #f6dadf; 
+            height: 645px;
+            margin: 0px;}
+
+.franja3 {background: #d6a590; 
+	    height: 35px;
+        position: relative; 
+	    top: -24px;}
+
+.titulo2 {font-family:"patua-one"; 
+	     font-weight: bold;
+         font-size: 70px; 
+	     text-align: left;
+         position: relative;
+	     bottom: 3px;
+         right: -28px; 
+ 	     color: #ad795b;}
+
+.columna-s1 {width: 355px; 
+	        height: 177px;
+            position: relative; 
+	        right: -36px;
+            bottom: -35px;}
+
+.parrafo-s1 {font-family: montserrat;
+	         font: normal;
+             color: black;
+             text-align: left;    
+	         font-size: 15px;
+             position: relative;
+             bottom: 24px;}
+
+.sub-s1 {color: #ad795b;
+         font-family: montserrat;
+         position: relative;
+         bottom: 12px;}
+
+.parrafo-s2 {font-family: montserrat;
+	         font: normal;
+             color: black;
+             text-align:left;    
+	         font-size: 15px;
+             position: relative;
+             bottom: 3px;}
+
+.sub-s2 {color: #ad795b;
+         font-family: montserrat;
+         position: relative;
+         bottom: -11px;}
+
+.parrafo-s3 {font-family: montserrat;
+	         font: normal;
+             color: black;
+             text-align: left;    
+	         font-size: 15px;
+             position: relative;
+             bottom: -21px;}
+
+.columna-s2 {display: flex;
+         width: 900px;
+         height: 500px;
+         position: relative;
+	     bottom: 194px;
+         right: -555px;}
+
+.columna-s2 img {width: 0px;
+            flex-grow: 1;
+            object-fit: cover;
+            opacity: .8;
+            transition: .5s ease;}
+
+.columna-s2 img:hover {cursor: e-resize;
+                   width: 600px;
+                   opacity: 1;
+                   filter: contrast(120%)}
+
+
+.franja4 {background: #d6a590; 
+	    height: 35px;
+        position: relative; 
+	    top: -180px;}
+
+#articulo4 {background: #bfd6ef; 
+            height: 900px;
+            margin: 0px;}
+
+.titulo3 {font-family:"patua-one"; 
+	     font-weight: bold;
+         font-size: 70px; 
+	     text-align: center;
+         position: relative;
+	     bottom: -65px;
+         right: -28px; 
+ 	     color: #ad795b;}
+
+.mapa {width: 703px;
+       height: 419px;
+       position: relative;
+       bottom: -137px;
+       left: 30px;}
+
+.videoyt {width: 692px; 
+	      height: 406px; 
+	      position: relative; 
+	      top: -284px;
+	      right: -379px;
+	      display: block; 
+	      margin: 0 auto; }
+
+aside img {width: 900px;
+          height: 200px;
+          position: relative;
+	      bottom: 231px;
+          margin-left: 303px;
+          display: block;
+          transition: 2s;}
+
+aside img:hover {transform: rotateX(360deg);}
+
+footer {height: 200px;
+        margin: 0px;}
+
+#imgpie {width: 65px;
+        margin-left: 20px;
+        position: relative;
+        bottom: 163px;}
+
+.gif {width: 780px;
+      height: 339px;
+      position: relative;
+      bottom: 168px;}
+
+form {width: 390px; 
+	      height: 406px; 
+	      position: relative; 
+	      top: -511px;
+	      right: -379px;
+	      display: block; 
+	      margin: 0 auto;}
+
+audio {position: relative;
+       right: -1081px;
+       bottom: 623px;}
+
+
+
